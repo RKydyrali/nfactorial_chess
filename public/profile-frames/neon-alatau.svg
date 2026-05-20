@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Neon Alatau profile frame">
+  <defs>
+    <linearGradient id="alatauRing" x1="76" x2="436" y1="70" y2="442">
+      <stop offset="0%" stop-color="#a5f3fc"/>
+      <stop offset="48%" stop-color="#0891b2"/>
+      <stop offset="100%" stop-color="#164e63"/>
+    </linearGradient>
+    <filter id="cyanGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#22d3ee" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="none"/>
+  <path fill="url(#alatauRing)" filter="url(#cyanGlow)" d="M256 27c126.5 0 229 102.5 229 229S382.5 485 256 485 27 382.5 27 256 129.5 27 256 27Zm0 70c-87.8 0-159 71.2-159 159s71.2 159 159 159 159-71.2 159-159S343.8 97 256 97Z"/>
+  <circle cx="256" cy="256" r="144" fill="none" stroke="#67e8f9" stroke-opacity="0.30" stroke-width="8"/>
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#cffafe" stroke-opacity="0.38" stroke-width="3" stroke-dasharray="28 16"/>
+</svg>

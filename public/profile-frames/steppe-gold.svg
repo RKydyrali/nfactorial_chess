@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Steppe Gold profile frame">
+  <defs>
+    <linearGradient id="goldRing" x1="74" x2="438" y1="72" y2="440">
+      <stop offset="0%" stop-color="#ffe59a"/>
+      <stop offset="46%" stop-color="#d6a231"/>
+      <stop offset="100%" stop-color="#6f4610"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.42"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="none"/>
+  <circle cx="256" cy="256" r="225" fill="url(#goldGlow)"/>
+  <path fill="url(#goldRing)" d="M256 28c126 0 228 102 228 228S382 484 256 484 28 382 28 256 130 28 256 28Zm0 68c-88.4 0-160 71.6-160 160s71.6 160 160 160 160-71.6 160-160S344.4 96 256 96Z"/>
+  <circle cx="256" cy="256" r="146" fill="none" stroke="#fff7d6" stroke-opacity="0.32" stroke-width="8"/>
+  <circle cx="256" cy="256" r="191" fill="none" stroke="#facc15" stroke-opacity="0.35" stroke-width="4" stroke-dasharray="6 18"/>
+</svg>

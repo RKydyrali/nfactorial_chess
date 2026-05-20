@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="nFactorial Crimson profile frame">
+  <defs>
+    <radialGradient id="crimsonGlow" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="48%" stop-color="#ef233c" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#e7132a" stop-opacity="0.62"/>
+    </radialGradient>
+    <linearGradient id="crimsonRing" x1="84" x2="428" y1="68" y2="444">
+      <stop offset="0%" stop-color="#ff5162"/>
+      <stop offset="45%" stop-color="#e7132a"/>
+      <stop offset="100%" stop-color="#8f0714"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#e7132a" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="none"/>
+  <circle cx="256" cy="256" r="222" fill="url(#crimsonGlow)" filter="url(#softShadow)"/>
+  <path fill="url(#crimsonRing)" d="M256 24c128.1 0 232 103.9 232 232S384.1 488 256 488 24 384.1 24 256 127.9 24 256 24Zm0 70c-89.5 0-162 72.5-162 162s72.5 162 162 162 162-72.5 162-162S345.5 94 256 94Z"/>
+  <circle cx="256" cy="256" r="148" fill="none" stroke="#ffffff" stroke-opacity="0.32" stroke-width="8"/>
+  <circle cx="256" cy="256" r="188" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="3" stroke-dasharray="16 20"/>
+</svg>

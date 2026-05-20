@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Champion Koshkar profile frame">
+  <defs>
+    <linearGradient id="championRing" x1="64" x2="448" y1="56" y2="456">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="36%" stop-color="#ef4444"/>
+      <stop offset="68%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="championShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#7c3aed" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="none"/>
+  <path fill="url(#championRing)" filter="url(#championShadow)" d="M256 22c129.2 0 234 104.8 234 234S385.2 490 256 490 22 385.2 22 256 126.8 22 256 22Zm0 74c-88.4 0-160 71.6-160 160s71.6 160 160 160 160-71.6 160-160S344.4 96 256 96Z"/>
+  <circle cx="256" cy="256" r="144" fill="none" stroke="#fef3c7" stroke-opacity="0.30" stroke-width="8"/>
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#fef3c7" stroke-opacity="0.32" stroke-width="4" stroke-dasharray="10 14"/>
+</svg>
